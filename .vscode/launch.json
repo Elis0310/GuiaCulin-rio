@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "editor-browser", // Recurso da versão 1.112
+            "request": "launch",
+            "name": "Debugar Guia Culinário",
+            "url": "http://localhost:5500/index.html", 
+            "webRoot": "${workspaceFolder}" 
+        }
+    ]
+}
