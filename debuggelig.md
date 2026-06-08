@@ -21,3 +21,4 @@ Este arquivo registra os desafios técnicos que encontrei durante o desenvolvime
 Corrigi a divergência de escrita entre o CSS e o HTML, além de ajustar o fluxo de versioneamento, garantindo que o código esteja pronto para o push no GitHub Pages.
 
 A ausência da imagem referenciada na meta tag gera um erro de 404 (Not Found), prejudicando o compartilhamento do site; por isso, em DevOps, validamos se todos os caminhos (ou assets) estáticos estão presentes antes do deploy final."
+Mudanças na fonte, adicionado um article "dica do chef".
