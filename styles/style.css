@@ -227,7 +227,7 @@ tbody tr:hover {
 /* --- RODAPÉ --- */
 footer {
   text-align: center;
-  background-color: var(--cor-texto-suave);
+  background-color: #555555;
   color: #ffffff;
   padding: 1.25rem 1rem;
   font-size: 0.9rem;
