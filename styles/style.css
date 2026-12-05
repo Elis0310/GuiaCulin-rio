@@ -311,3 +311,15 @@ footer p {
     text-transform: capitalize;
   }
 }
+footer a:link,
+footer a:visited {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+footer a:hover,
+footer a:focus,
+footer a:active {
+  color: #fff59d;
+}
